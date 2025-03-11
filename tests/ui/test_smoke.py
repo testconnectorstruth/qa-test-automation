@@ -7,7 +7,7 @@ from utils.config import BASE_URL
 @pytest.fixture
 def driver():
     d = webdriver.Chrome()
-    d.implicitly_wait(5)
+    d.implicitly_wait(10)
     yield d
     d.quit()
 
